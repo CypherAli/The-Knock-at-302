@@ -1,0 +1,134 @@
+{
+  "actor": "Spider",
+  "height": 1.15,
+  "bones": 26,
+  "lod0Triangles": 23246,
+  "lod1Triangles": 9296,
+  "materials": [
+    {
+      "name": "N12_Spider_Carapace",
+      "color": [
+        0.018,
+        0.021,
+        0.019
+      ],
+      "roughness": 0.42,
+      "texture": "",
+      "alpha": false,
+      "kind": "carapace"
+    },
+    {
+      "name": "N12_Spider_Ridges",
+      "color": [
+        0.035,
+        0.037,
+        0.032
+      ],
+      "roughness": 0.48,
+      "texture": "",
+      "alpha": false,
+      "kind": "carapace"
+    },
+    {
+      "name": "N12_Spider_HeadSkin",
+      "color": [
+        0.55,
+        0.58,
+        0.52
+      ],
+      "roughness": 0.68,
+      "texture": "TX12_TX12_young_lightskinned_female_diffuse3.png",
+      "alpha": false,
+      "kind": "skin"
+    },
+    {
+      "name": "N12_Spider_EyesBlack",
+      "color": [
+        0.002,
+        0.003,
+        0.002
+      ],
+      "roughness": 0.12,
+      "texture": "",
+      "alpha": false,
+      "kind": "skin"
+    },
+    {
+      "name": "N12_Spider_EyeSockets",
+      "color": [
+        0.11,
+        0.12,
+        0.1
+      ],
+      "roughness": 0.56,
+      "texture": "",
+      "alpha": false,
+      "kind": "skin"
+    },
+    {
+      "name": "N12_Spider_MainEyes",
+      "color": [
+        0.65,
+        0.64,
+        0.58
+      ],
+      "roughness": 0.18,
+      "texture": "TX12_TX12_brown_eye.png",
+      "alpha": false,
+      "kind": "skin"
+    }
+  ],
+  "meshCount": 12,
+  "meshes": [
+    {
+      "name": "Spider_Head",
+      "tris": 5074
+    },
+    {
+      "name": "Spider_MainEyes",
+      "tris": 172
+    },
+    {
+      "name": "Spider_EyesBlack",
+      "tris": 4500
+    },
+    {
+      "name": "Spider_Ridges",
+      "tris": 4500
+    },
+    {
+      "name": "Spider_EyeSockets",
+      "tris": 4500
+    },
+    {
+      "name": "Spider_Carapace",
+      "tris": 4500
+    },
+    {
+      "name": "Spider_Head_LOD1",
+      "tris": 2028
+    },
+    {
+      "name": "Spider_MainEyes_LOD1",
+      "tris": 68
+    },
+    {
+      "name": "Spider_EyesBlack_LOD1",
+      "tris": 1800
+    },
+    {
+      "name": "Spider_Ridges_LOD1",
+      "tris": 1800
+    },
+    {
+      "name": "Spider_EyeSockets_LOD1",
+      "tris": 1800
+    },
+    {
+      "name": "Spider_Carapace_LOD1",
+      "tris": 1800
+    }
+  ],
+  "rigType": "Generic, actual bind pose; no humanoid retarget dependency",
+  "reference": "Characters/NPC_Concepts/Ghost_Lineup03.png"
+}

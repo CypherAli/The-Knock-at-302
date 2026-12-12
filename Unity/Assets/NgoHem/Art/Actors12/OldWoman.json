@@ -1,0 +1,174 @@
+{
+  "actor": "OldWoman",
+  "height": 1.54,
+  "bones": 64,
+  "lod0Triangles": 33106,
+  "lod1Triangles": 13236,
+  "materials": [
+    {
+      "name": "N12_OldWoman_Skin",
+      "color": [
+        0.91,
+        0.88,
+        0.83
+      ],
+      "roughness": 0.6,
+      "texture": "TX12_old_lightskinned_female_diffuse2.png",
+      "alpha": false,
+      "kind": "skin"
+    },
+    {
+      "name": "N12_OldWoman_Eyes",
+      "color": [
+        0.74,
+        0.74,
+        0.7
+      ],
+      "roughness": 0.22,
+      "texture": "TX12_brown_eye.png",
+      "alpha": false,
+      "kind": "skin"
+    },
+    {
+      "name": "N12_OldWoman_Brows",
+      "color": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "roughness": 0.8,
+      "texture": "TX12_eyebrow001.png",
+      "alpha": true,
+      "kind": "hair"
+    },
+    {
+      "name": "N12_OldWoman_Blouse",
+      "color": [
+        0.2,
+        0.105,
+        0.065
+      ],
+      "roughness": 0.84,
+      "texture": "",
+      "alpha": false,
+      "kind": "cloth"
+    },
+    {
+      "name": "N12_OldWoman_ClothDark",
+      "color": [
+        0.022,
+        0.022,
+        0.025
+      ],
+      "roughness": 0.9,
+      "texture": "",
+      "alpha": false,
+      "kind": "cloth"
+    },
+    {
+      "name": "N12_OldWoman_GrayHair",
+      "color": [
+        0.22,
+        0.23,
+        0.23
+      ],
+      "roughness": 0.77,
+      "texture": "",
+      "alpha": false,
+      "kind": "hair"
+    },
+    {
+      "name": "N12_OldWoman_GrayRoots",
+      "color": [
+        0.07,
+        0.075,
+        0.073
+      ],
+      "roughness": 0.8,
+      "texture": "",
+      "alpha": false,
+      "kind": "hair"
+    },
+    {
+      "name": "N12_OldWoman_RubberSlippers",
+      "color": [
+        0.024,
+        0.025,
+        0.023
+      ],
+      "roughness": 0.9,
+      "texture": "",
+      "alpha": false,
+      "kind": "cloth"
+    }
+  ],
+  "meshCount": 16,
+  "meshes": [
+    {
+      "name": "OldWoman_Skin",
+      "tris": 15999
+    },
+    {
+      "name": "OldWoman_Eyes",
+      "tris": 172
+    },
+    {
+      "name": "OldWoman_Brows",
+      "tris": 192
+    },
+    {
+      "name": "OldWoman_Blouse",
+      "tris": 9999
+    },
+    {
+      "name": "OldWoman_Trousers",
+      "tris": 1712
+    },
+    {
+      "name": "OldWoman_HairCap",
+      "tris": 1120
+    },
+    {
+      "name": "OldWoman_GrayHair",
+      "tris": 3264
+    },
+    {
+      "name": "OldWoman_RubberSlippers",
+      "tris": 648
+    },
+    {
+      "name": "OldWoman_Skin_LOD1",
+      "tris": 6399
+    },
+    {
+      "name": "OldWoman_Eyes_LOD1",
+      "tris": 68
+    },
+    {
+      "name": "OldWoman_Brows_LOD1",
+      "tris": 76
+    },
+    {
+      "name": "OldWoman_Blouse_LOD1",
+      "tris": 3999
+    },
+    {
+      "name": "OldWoman_Trousers_LOD1",
+      "tris": 684
+    },
+    {
+      "name": "OldWoman_HairCap_LOD1",
+      "tris": 448
+    },
+    {
+      "name": "OldWoman_GrayHair_LOD1",
+      "tris": 1304
+    },
+    {
+      "name": "OldWoman_RubberSlippers_LOD1",
+      "tris": 258
+    }
+  ],
+  "rigType": "Generic, actual bind pose; no humanoid retarget dependency",
+  "reference": "Characters/NPC_Concepts/Ghost_Lineup03.png"
+}

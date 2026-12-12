@@ -1,0 +1,34 @@
+{
+  "actor": "BurnedShadow",
+  "height": 1.91,
+  "bones": 64,
+  "lod0Triangles": 5500,
+  "lod1Triangles": 2200,
+  "materials": [
+    {
+      "name": "N12_BurnedShadow_Soot",
+      "color": [
+        0.003,
+        0.004,
+        0.003
+      ],
+      "roughness": 0.98,
+      "texture": "",
+      "alpha": false,
+      "kind": "ash"
+    }
+  ],
+  "meshCount": 2,
+  "meshes": [
+    {
+      "name": "BurnedShadow_Skin",
+      "tris": 5500
+    },
+    {
+      "name": "BurnedShadow_Skin_LOD1",
+      "tris": 2200
+    }
+  ],
+  "rigType": "Generic, actual bind pose; no humanoid retarget dependency",
+  "reference": "Characters/NPC_Concepts/Ghost_Lineup03.png"
+}

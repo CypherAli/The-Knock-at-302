@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "source": "Hanoi_Map07.blend",
+ "note": "Lớp chi tiết Bản 14b; toạ độ thế giới như Map07Guardrails12",
+ "meshes": [
+  "Map14_IronRust",
+  "Map14_IronPainted",
+  "Map14_Tole",
+  "Map14_ToleBlue",
+  "Map14_ACWhite",
+  "Map14_ACGrille",
+  "Map14_Cloth",
+  "Map14_ClothRed",
+  "Map14_ClothBlue",
+  "Map14_ClothWhite",
+  "Map14_Wire"
+ ],
+ "stats": {
+  "cage": 51,
+  "ac": 24,
+  "laundry": 20,
+  "annex": 0,
+  "wires": 20
+ },
+ "tris": 27616
+}

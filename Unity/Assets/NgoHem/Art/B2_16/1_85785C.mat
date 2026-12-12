@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 1_85785C
+  m_Shader: {fileID: 4800000, guid: 5b202577c6276664dad3b9881a0c0a30, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Dust:
+        m_Texture: {fileID: 2800000, guid: 1383812c1ef2389488307ecdac814d0b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Grain:
+        m_Texture: {fileID: 2800000, guid: eb8d1e8825a6f0a4db74f12a83ea31ae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Wood:
+        m_Texture: {fileID: 2800000, guid: ac6e44e3b7594f34f814ce3e281e73ff, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Kind: 1
+    m_Colors:
+    - _Color: {r: 0.52156866, g: 0.47058824, b: 0.36078432, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

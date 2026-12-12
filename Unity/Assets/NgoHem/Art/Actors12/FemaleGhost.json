@@ -1,0 +1,154 @@
+{
+ "actor": "FemaleGhost",
+ "height": 1.67,
+ "bones": 64,
+ "lod0Triangles": 34968,
+ "lod1Triangles": 13981,
+ "materials": [
+  {
+   "name": "N12_FemaleGhost_Skin",
+   "color": [
+    0.8,
+    0.86,
+    0.83
+   ],
+   "roughness": 0.6,
+   "texture": "TX12_young_lightskinned_female_diffuse3.png",
+   "alpha": false,
+   "kind": "skin"
+  },
+  {
+   "name": "N12_FemaleGhost_Eyes",
+   "color": [
+    0.74,
+    0.74,
+    0.7
+   ],
+   "roughness": 0.22,
+   "texture": "TX12_brown_eye.png",
+   "alpha": false,
+   "kind": "skin"
+  },
+  {
+   "name": "N12_FemaleGhost_Brows",
+   "color": [
+    0.3,
+    0.29,
+    0.28
+   ],
+   "roughness": 0.8,
+   "texture": "TX12_eyebrow001.png",
+   "alpha": true,
+   "kind": "hair"
+  },
+  {
+   "name": "N12_FemaleGhost_Blouse",
+   "color": [
+    0.5,
+    0.03,
+    0.045
+   ],
+   "roughness": 0.72,
+   "texture": "",
+   "alpha": false,
+   "kind": "cloth"
+  },
+  {
+   "name": "N12_FemaleGhost_ClothDark",
+   "color": [
+    0.022,
+    0.022,
+    0.025
+   ],
+   "roughness": 0.9,
+   "texture": "",
+   "alpha": false,
+   "kind": "cloth"
+  },
+  {
+   "name": "N12_FemaleGhost_BlackHair",
+   "color": [
+    0.035,
+    0.035,
+    0.038
+   ],
+   "roughness": 0.9,
+   "texture": "TX12_long01_diffuse.png",
+   "alpha": true,
+   "kind": "hair"
+  },
+  {
+   "name": "N12_FemaleGhost_FrontHair",
+   "color": [
+    0.009,
+    0.01,
+    0.011
+   ],
+   "roughness": 0.9,
+   "texture": "",
+   "alpha": false,
+   "kind": "hair"
+  }
+ ],
+ "meshCount": 14,
+ "meshes": [
+  {
+   "name": "FemaleGhost_Skin",
+   "tris": 16000
+  },
+  {
+   "name": "FemaleGhost_Eyes",
+   "tris": 172
+  },
+  {
+   "name": "FemaleGhost_Brows",
+   "tris": 192
+  },
+  {
+   "name": "FemaleGhost_Blouse",
+   "tris": 10000
+  },
+  {
+   "name": "FemaleGhost_Trousers",
+   "tris": 1712
+  },
+  {
+   "name": "FemaleGhost_Hair",
+   "tris": 4108
+  },
+  {
+   "name": "FemaleGhost_FrontHair",
+   "tris": 2784
+  },
+  {
+   "name": "FemaleGhost_Skin_LOD1",
+   "tris": 6400
+  },
+  {
+   "name": "FemaleGhost_Eyes_LOD1",
+   "tris": 68
+  },
+  {
+   "name": "FemaleGhost_Brows_LOD1",
+   "tris": 75
+  },
+  {
+   "name": "FemaleGhost_Blouse_LOD1",
+   "tris": 4000
+  },
+  {
+   "name": "FemaleGhost_Trousers_LOD1",
+   "tris": 683
+  },
+  {
+   "name": "FemaleGhost_Hair_LOD1",
+   "tris": 1643
+  },
+  {
+   "name": "FemaleGhost_FrontHair_LOD1",
+   "tris": 1112
+  }
+ ],
+ "rigType": "Generic, actual bind pose; no humanoid retarget dependency",
+ "reference": "Characters/NPC_Concepts/Ghost_Lineup03.png"
+}

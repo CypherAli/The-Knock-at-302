@@ -1,0 +1,36 @@
+NGÕ 13    /    KHU TẬP THỂ B2    /    BẢN 16
+
+Giải nén trọn bộ, sau đó chạy CHAY_NGO13.cmd. Bạn cũng có thể mở Windows\Ngo13.exe.
+
+Ca trực đêm
+1. Đến bàn bảo vệ hoặc dùng F2. Nhấn E, chọn K04 bằng phím mũi tên hoặc chuột. Space phóng to. Tab chuyển góc nhìn.
+2. Quan sát người đứng ở cửa 302 rồi nhấn R. Đợi khoảng hai giây trước khi bấm để lưu đủ đoạn ghi. R chuyển giữa xem lại và trực tiếp. E hoặc Esc rời bàn.
+3. Lên tầng 3, đứng cách cửa 302 khoảng một mét. Cúi nhìn vệt kéo sát khung cửa. Khi hiện lời nhắc, nhấn E để chụp. Có thể rời đi mà không cần mở cửa.
+4. Trở lại bàn trực và nhấn E để đối chiếu. Bạn vẫn có thể tự do đi lại sau khi hoàn thành.
+
+Bản ghi K04 và tiến độ nhiệm vụ chỉ được giữ trong phiên chơi. Thoát game sẽ bắt đầu ca trực mới.
+
+Điều khiển
+WASD di chuyển, Shift chạy, Space nhảy, chuột phải nhìn gần. F bật hoặc tắt đèn pin. E mở cửa, nói chuyện, nhặt hoặc thả đồ có thể cầm. Esc tạm dừng.
+F1 bật hoặc ẩn gợi ý. F2 tới phòng trực. F3 tới căn 101. F4 soi gương ở căn 403. F5 vào hoặc rời khu xem nhân vật. F9 đổi mức đồ họa.
+
+Nội thất
+32 căn hộ dùng chung mặt bằng, với các biến thể màu tường, đồ gỗ, vải, đèn và đồ sinh hoạt. Các chi tiết nhỏ như chai lọ, đồng hồ và sách là đồ trang trí. Chỉ một số đồ gốm hỗ trợ nhặt thả.
+Các cảnh ở tầng 3 diễn ra theo tiến độ của ca trực. Bóng người và nhện xuất hiện khi bạn ngoảnh lại sau khi chụp dấu vết. Chúng không gây sát thương.
+
+Ảnh tham khảo cho căn hộ tập thể Vọng Đức
+https://cafef.vn/ben-trong-khu-tap-the-toi-tan-o-ha-noi-duoc-rao-ban-gan-10-ty-dong-can-188241028094704727.chn
+
+Ảnh đối chiếu kiến trúc
+Khu tập thể Hà Nội, VTC News đăng trên CafeF
+https://cafef.vn/ben-trong-nhung-khu-tap-the-xuong-cap-tren-dat-vang-ha-noi-18826031614155495.chn
+Cư xá Thanh Đa, CafeLand
+https://cafeland.vn/tin-tuc/can-ke-tuoi-50-cu-xa-thanh-da-10-nam-mon-moi-cho-doi-du-an-tai-dinh-cu-118399.html
+
+Vật liệu CC0 từ Poly Haven
+https://polyhaven.com/a/worn_plaster_wall
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/scuffed_cement
+https://polyhaven.com/a/concrete_floor_worn_001
+
+Các ảnh báo chí chỉ dùng để đối chiếu. Quyền đối với các tài sản có sẵn của Ngõ 13 được giữ nguyên.

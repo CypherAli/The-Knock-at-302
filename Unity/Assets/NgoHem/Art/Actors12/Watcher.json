@@ -1,0 +1,34 @@
+{
+  "actor": "Watcher",
+  "height": 1.91,
+  "bones": 64,
+  "lod0Triangles": 1600,
+  "lod1Triangles": 288,
+  "materials": [
+    {
+      "name": "N12_Watcher_Soot",
+      "color": [
+        0.003,
+        0.004,
+        0.003
+      ],
+      "roughness": 0.98,
+      "texture": "",
+      "alpha": false,
+      "kind": "ash"
+    }
+  ],
+  "meshCount": 2,
+  "meshes": [
+    {
+      "name": "Watcher_Skin",
+      "tris": 1600
+    },
+    {
+      "name": "Watcher_Skin_LOD1",
+      "tris": 288
+    }
+  ],
+  "rigType": "Generic, actual bind pose; no humanoid retarget dependency",
+  "reference": "Characters/NPC_Concepts/Ghost_Lineup03.png"
+}
