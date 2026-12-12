@@ -1,0 +1,24 @@
+NGÕ 13    /    KHU TẬP THỂ B2    /    BẢN 15
+
+Chơi trên Windows
+Giải nén trọn bộ, rồi chạy CHAY_NGO13.cmd. Nếu đã ở trong thư mục Windows, mở Ngo13.exe.
+F3 đưa bạn tới căn 101. Từ đó có thể xem dãy cửa B2. Dùng thang bộ hoặc thang máy lên tầng 3 để xem căn 302.
+Dùng chuột để nhìn, WASD để đi, E tương tác, F bật hoặc tắt đèn pin, F1 ẩn hướng dẫn. F9 đổi mức đồ họa. Ở mức Thấp, hiệu ứng bóng tiếp xúc và quầng đèn được tắt.
+
+Phạm vi
+Cả tám tầng dùng chung kết cấu hành lang. Màu cửa và đồ sinh hoạt thay đổi theo căn. Sơn vôi ngả kem, phần ẩm đậm hơn sát chân tường. Cửa chớp và lưới sắt có khung, bậc, bản lề và biển số. Đèn ống, ống nước, dầm và ô gió đi theo chiều hành lang. Đã chỉnh thêm mặt đường ướt, cầu thang và một số vật liệu bên ngoài.
+Đồ nhỏ trang trí không có va chạm riêng. Cửa tiếp tục dùng bản lề và vùng tương tác của bản gốc.
+
+Ảnh đối chiếu kiến trúc
+Khu tập thể Hà Nội, VTC News đăng trên CafeF
+https://cafef.vn/ben-trong-nhung-khu-tap-the-xuong-cap-tren-dat-vang-ha-noi-18826031614155495.chn
+Cư xá Thanh Đa, CafeLand
+https://cafeland.vn/tin-tuc/can-ke-tuoi-50-cu-xa-thanh-da-10-nam-mon-moi-cho-doi-du-an-tai-dinh-cu-118399.html
+
+Vật liệu CC0 từ Poly Haven
+https://polyhaven.com/a/worn_plaster_wall
+https://polyhaven.com/a/painted_plaster_wall
+https://polyhaven.com/a/scuffed_cement
+https://polyhaven.com/a/concrete_floor_worn_001
+
+Các ảnh báo chí chỉ dùng để đối chiếu. Quyền đối với các tài sản có sẵn của Ngõ 13 được giữ nguyên.

@@ -1,0 +1,32 @@
+NGÕ 13 — CHẠY GAME TRÊN WINDOWS
+
+Chơi ngay
+Nhấp đúp CHAY_NGO13.cmd. Bản Windows đã dựng sẵn và chạy ở 1280 × 720. Nhấn F4 để soi gương tại căn 403. Khi chuyển game sang máy khác, chép cả thư mục Windows.
+
+Nếu cần tự dựng lại bản Windows
+1. Mở Unity Hub từ menu Start của Windows và chọn Sign in. Sau khi đăng nhập trên trình duyệt, quay lại Hub.
+2. Bấm biểu tượng bánh răng (Settings / Preferences), chọn Licenses. Một số bản Hub đặt Licenses ngay ở thanh bên trái.
+3. Nếu Unity Personal đã hiện và còn hiệu lực, chuyển sang bước 4. Nếu danh sách trống và bạn đủ điều kiện dùng Personal, chọn Add license → Get a free personal license. Đọc điều khoản và tự chọn Agree and get personal edition license. Nếu tài khoản dùng giấy phép của tổ chức, đăng nhập tài khoản đã được cấp quyền rồi bấm Refresh.
+4. Trong Unity Hub, mở thư mục Ngo13\Unity bằng Editor 6000.6.7f1. Lưu scene, thoát chế độ Play, rồi chọn NgoHem → Build Windows - Ngo 13.
+5. Sau khi build thành công, nhấp đúp CHAY_NGO13.cmd để mở game ở 1280 × 720. Lần sau dùng lại CHAY_NGO13.cmd hoặc mở Windows\Ngo13.exe. Khi sao chép sang máy khác, chép nguyên thư mục Windows.
+
+Nếu game chưa mở
+• Nếu Build.log có dòng “No valid Unity Editor license found”, hoàn tất các bước 1–3 rồi chạy lại.
+• Nếu báo thiếu Editor, kiểm tra Unity Hub → Installs. Dự án dùng Unity 6000.6.7f1 với hỗ trợ build Windows. Nếu đã cài Editor ở vị trí riêng, thêm thư mục Unity của dự án vào Hub, mở bằng đúng phiên bản, rồi dùng menu NgoHem → Build Windows - Ngo 13.
+• Nếu còn lỗi khác, xem dòng báo lỗi đầu tiên trong Build.log cạnh CHAY_NGO13.cmd.
+
+Điều khiển
+• W/A/S/D để đi, chuột để nhìn, giữ Shift khi đi tới để chạy. Giữ chuột phải để nhìn gần, F bật/tắt đèn pin, E tương tác, Esc tạm dừng.
+• F2 tới phòng trực. Tại bàn trực nhấn E, dùng ←/→ chọn camera K04, Space phóng lớn, R lưu clip khi có bất thường. Sau đó lên tầng 3 kiểm tra cửa 302 và trở về bàn trực.
+• F4 tới gương phòng 403 để xem tóc, mắt, vai và tay cầm đèn. F5 mở khu xem các nhân vật. F1 ẩn/hiện hướng dẫn.
+
+Nếu thấy giật
+• Nhấn F10 để xem FPS và mức đồ họa. Mặc định là Medium (Vừa), mục tiêu 60 FPS. Nhấn F9 vài lần đến khi thấy Low (Thấp). Việc chọn tay giữ mức đó đến khi thoát game.
+• Ở mức Thấp, game giảm độ phân giải gương, ngân sách đèn và mưa, khoảng cách bóng và tắt khử răng cưa đa mẫu. Giữ cửa sổ ở 1280 × 720 khi thử.
+• Sau lần build đầu, chạy bằng trình khởi động hoặc trực tiếp file .exe và đóng Unity Editor để dành bộ nhớ cho game.
+
+Kiểm tra kỹ thuật
+Tóc và tóc gáy có 111.733 tam giác ở cận cảnh và 55.937 tam giác ở mẫu nhẹ. Hai mẫu dùng cùng bộ xương. Trong Unity đã kiểm tra khi soi gương, xoay đầu, bước ngang và bật/tắt đèn pin.
+
+
+
